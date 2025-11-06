@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Results and logs
+results/models/*.pth
+results/logs/*
+results/figures/*
+*.log
+logs/*.log
+
+# Process ID files
+.backend.pid
+.frontend.pid
+.tensorboard.pid
+*.pid
+
+# Data
+data/real_world/*.csv
+data/synthetic/*.csv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Distribution
+dist/
+build/
+*.egg-info/
